@@ -1,0 +1,6 @@
+{
+  "appId": "com.wolesto.nazm",
+  "appName": "Nazm",
+  "webDir": "www",
+  "android": { "backgroundColor": "#05050a" }
+}
